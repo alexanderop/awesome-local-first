@@ -191,6 +191,7 @@ Local-first software prioritizes **data ownership**, **offline functionality**, 
 - [Actual](https://actualbudget.com) – Local-first budgeting
 - [Finbodhi (2025)](https://finbodhi.com) – Encrypted personal-finance app
 - [Timelinize (2025)](https://timelinize.com) – Local data aggregation into a personal timeline
+- [TallyCrisp](https://tallycrisp.com) – Local-first, offline-capable multi-ledger bookkeeping PWA stored in IndexedDB with client-side WebP receipt compression, browser-local bank CSV import (no Plaid), optional text sync, and permanently free Excel/Word/JSON exports. [MIT CSV & MCP Kit](https://github.com/bianhai-111/tallycrisp-csv-mcp-kit)
 
 **Health & Fitness**
 - [nobro.app](https://nobro.app/) – Minimalist offline-first workout program tracker. State lives in localStorage, program is editable JSON, 11 locales
