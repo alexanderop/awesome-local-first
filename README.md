@@ -8,6 +8,7 @@ Local-first software prioritizes **data ownership**, **offline functionality**, 
 ---
 
 ## 🧩 Core Resources
+- [Offline GIF Editor](https://offlinegifeditor.com/) - 100% client-side, zero-upload browser GIF studio with 35 editing/compression/inspection tools and no server storage or COOP/COEP dependency (companion OSS inspector: [gif89a-alpha-budget-kit](https://github.com/soler-yang/gif89a-alpha-budget-kit)).
 
 ### Foundational Articles
 - [Local-First Software](https://www.inkandswitch.com/local-first/) – The original article introducing local-first principles by Ink & Switch
