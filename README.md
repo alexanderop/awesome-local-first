@@ -198,6 +198,8 @@ Local-first software prioritizes **data ownership**, **offline functionality**, 
 **Food & Cooking**
 - [Recipe Jar](https://recipejar.app) – Local-first recipe keeper with no database: recipes live in your browser's IndexedDB. Paste a link to save a clean, ad-free card; unlimited recipes, fully offline as a PWA, one-file export for backups. The only server is a stateless fetch proxy that stores nothing. Open source (Svelte 5).
 
+- [Ledger & Loom Offline Suite](https://ledger-and-loom.vercel.app/software/) – 7 zero-dependency offline standalone desktop apps (PDF studio, receipt vault, focus timer, password vault, CSV/PII scrubber, local markdown publisher) plus free client-side financial calculators with zero cloud accounts or telemetry. [Free Tools & Repo](https://github.com/alexcarney460-hue/free-2027-financial-spreadsheets-and-calculators)
+
 ### Learning Resources
 - [SQLite in Vue Guide](https://alexop.dev/posts/sqlite-vue3-offline-first-web-apps-guide/) – Building offline-first Vue apps
 - [An Interactive Intro to CRDTs](https://jakelazaroff.com/words/an-interactive-intro-to-crdts/) – Hands-on tutorial
