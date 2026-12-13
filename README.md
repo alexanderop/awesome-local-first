@@ -182,6 +182,7 @@ Local-first software prioritizes **data ownership**, **offline functionality**, 
 **Productivity & Collaboration**
 - [Excalidraw](https://excalidraw.com) – Collaborative drawing
 - [tldraw](https://tldraw.com) – Open-source infinite canvas whiteboard SDK
+- [Can](https://can.zeeland.studio) – Local-first infinite canvas for macOS and web combining notes, documents, mind maps, and flowcharts with zero login
 - [Huly](https://huly.io) – Open-source all-in-one project management platform with offline-first client
 - [Superhuman](https://superhuman.com) – Offline-first email client
 - [GitComet](https://github.com/Auto-Explore/GitComet) – Open-source (AGPL-3.0) local-first Git GUI in Rust for Linux, macOS, and Windows
