@@ -198,6 +198,9 @@ Local-first software prioritizes **data ownership**, **offline functionality**, 
 **Food & Cooking**
 - [Recipe Jar](https://recipejar.app) – Local-first recipe keeper with no database: recipes live in your browser's IndexedDB. Paste a link to save a clean, ad-free card; unlimited recipes, fully offline as a PWA, one-file export for backups. The only server is a stateless fetch proxy that stores nothing. Open source (Svelte 5).
 
+**3D Printing & CAD**
+- [STL Repair Lab](https://stlrepairlab.com/) – Browser-local 3D print STL mesh repair (`manifold-3d` WebAssembly), 3MF/STL/OBJ conversion, STEP export tolerance calculator, and G-code layer viewer. All geometry runs inside a local Web Worker with zero uploads, no accounts, and works offline after load. Companion CLI is open source ([MIT](https://github.com/jerryjiao/stl-mesh-audit)).
+
 ### Learning Resources
 - [SQLite in Vue Guide](https://alexop.dev/posts/sqlite-vue3-offline-first-web-apps-guide/) – Building offline-first Vue apps
 - [An Interactive Intro to CRDTs](https://jakelazaroff.com/words/an-interactive-intro-to-crdts/) – Hands-on tutorial
