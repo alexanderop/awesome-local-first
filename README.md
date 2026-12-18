@@ -194,6 +194,7 @@ Local-first software prioritizes **data ownership**, **offline functionality**, 
 
 **Health & Fitness**
 - [nobro.app](https://nobro.app/) – Minimalist offline-first workout program tracker. State lives in localStorage, program is editable JSON, 11 locales
+- [Corbase](https://github.com/apogex/corbase) - Open-source (AGPL-3.0) local-first desktop app (macOS and Linux) for Apple Health recovery, sleep, and endurance analytics. Telemetry is stored locally in an embedded DuckDB database, with optional iCloud Drive or Syncthing folder sync for settings and journals. An optional BYOK Gemini AI analyst is off by default (nothing leaves the device unless enabled, and users can lock private journal tags or disable AI sharing per day). [Website](https://corbase.app)
 
 **Food & Cooking**
 - [Recipe Jar](https://recipejar.app) – Local-first recipe keeper with no database: recipes live in your browser's IndexedDB. Paste a link to save a clean, ad-free card; unlimited recipes, fully offline as a PWA, one-file export for backups. The only server is a stateless fetch proxy that stores nothing. Open source (Svelte 5).
