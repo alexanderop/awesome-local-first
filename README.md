@@ -191,6 +191,7 @@ Local-first software prioritizes **data ownership**, **offline functionality**, 
 - [Actual](https://actualbudget.com) – Local-first budgeting
 - [Finbodhi (2025)](https://finbodhi.com) – Encrypted personal-finance app
 - [Timelinize (2025)](https://timelinize.com) – Local data aggregation into a personal timeline
+- [Loupist](https://github.com/loupistai/loupist) – Local-first AI investment research desktop app (MIT, Electron + Rust/SQLite). Stores a verifiable citation graph (World) and Markdown wiki (Lens) with deterministic 0-LLM exact-decimal checks locally on disk, with no Loupist account and zero telemetry.
 
 **Health & Fitness**
 - [nobro.app](https://nobro.app/) – Minimalist offline-first workout program tracker. State lives in localStorage, program is editable JSON, 11 locales
