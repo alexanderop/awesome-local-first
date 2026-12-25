@@ -175,6 +175,7 @@ Local-first software prioritizes **data ownership**, **offline functionality**, 
 **Language Learning**
 - [EchoTalk](https://alisolphp.github.io/EchoTalk/) – Privacy-first offline shadowing practice PWA. AI pronunciation feedback, local recordings, no account needed.
 - [KaChiKa](https://kachika.app/) – Local-first AI photo-to-flashcard app for language learners. Snap a photo of a real-world object and KaChiKa extracts vocabulary with example sentences. All images are processed and stored on-device — no upload. Uses spaced repetition for review scheduling. Available on [iOS](https://apps.apple.com/app/id6740193802) and [Android](https://play.google.com/store/apps/details?id=com.hugo.photoen).
+- [Word Atlas (Ciguang)](https://0xlei.tech/words/) – Local-first English vocabulary explorer and spaced-repetition app backed by a 7,298-word CC BY 4.0 illustrated dataset (14,596 UK & US voiced example sentences) stored locally in SQLite with native Swift FSRS-6 scheduling, a 120Hz Metal 3D star-map, zero ads, and full offline study. [GitHub](https://github.com/designfuchen/word-atlas) · [iOS](https://apps.apple.com/app/id6827459612)
 
 **Writing & Editing**
 - [Harper](https://writewithharper.com/) – Privacy-first, local grammar checker for prose.
