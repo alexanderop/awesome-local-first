@@ -154,6 +154,7 @@ Local-first software prioritizes **data ownership**, **offline functionality**, 
 ### Example Applications
 
 **Knowledge Management & Notes**
+- [Alook](https://alook.ai) – Open-source (Apache-2.0) local-first multiplayer team chat workspace connecting local AI coding agents (Claude Code, Codex, OpenCode) into shared channels without uploading repos to the cloud ([GitHub](https://github.com/alookai/alook))
 - [Anytype](https://anytype.io) – Local-first, P2P, E2E encrypted knowledge OS
 - [AFFiNE](https://affine.pro) – Open-source workspace combining docs, whiteboards, and databases
 - [AppFlowy](https://appflowy.com) – Open-source Notion alternative with full offline mode
