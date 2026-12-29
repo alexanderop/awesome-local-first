@@ -154,7 +154,6 @@ Local-first software prioritizes **data ownership**, **offline functionality**, 
 ### Example Applications
 
 **Knowledge Management & Notes**
-- [Alook](https://alook.ai) – Open-source (Apache-2.0) local-first multiplayer team chat workspace connecting local AI coding agents (Claude Code, Codex, OpenCode) into shared channels without uploading repos to the cloud ([GitHub](https://github.com/alookai/alook))
 - [Anytype](https://anytype.io) – Local-first, P2P, E2E encrypted knowledge OS
 - [AFFiNE](https://affine.pro) – Open-source workspace combining docs, whiteboards, and databases
 - [AppFlowy](https://appflowy.com) – Open-source Notion alternative with full offline mode
@@ -187,6 +186,7 @@ Local-first software prioritizes **data ownership**, **offline functionality**, 
 - [Superhuman](https://superhuman.com) – Offline-first email client
 - [GitComet](https://github.com/Auto-Explore/GitComet) – Open-source (AGPL-3.0) local-first Git GUI in Rust for Linux, macOS, and Windows
 - [AI Workdeck](https://github.com/zeweihan/aiworkdeck) – Open-source AI-native workspace for legal and document-heavy workflows. Local-first with Ollama + local storage, OCR, due-diligence risk flagging, evidence-chain management, WPS WebOffice integration. Self-hosted (Java/Spring Boot + Vue + Electron + Docker, AGPLv3).
+- [Alook](https://alook.ai) – Open-source (Apache-2.0) team & community chat workspace where bring-your-own AI coding agents (Claude Code, Codex, OpenCode) execute locally on your machine to keep repositories and credentials local while sharing hosted or self-hosted channels ([GitHub](https://github.com/alookai/alook))
 
 **Personal & Finance**
 - [Actual](https://actualbudget.com) – Local-first budgeting
